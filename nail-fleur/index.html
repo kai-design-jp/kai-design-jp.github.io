@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ネイルサロン フルール｜小さな爪に、大きなときめきを。</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@700&family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ページ全体の基本 */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: "Zen Maru Gothic", sans-serif; color: #4A3F35; background: #FDF6F3; }
+img { max-width: 100%; display: block; }
+a { text-decoration: none; }
+
+/* ヒーロー */
+.hero { background: #FDF6F3; padding: 24px; text-align: center; }
+.hero-photo { width: 327px; max-width: 100%; height: 280px; margin: 0 auto; border-radius: 16px; overflow: hidden; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; }
+.hero h1 { font-family: "Shippori Mincho", serif; font-size: 28px; margin-top: 24px; }
+.hero p { font-size: 16px; margin-top: 16px; }
+.btn { display: inline-block; width: 200px; padding: 15px 0; margin-top: 24px; background: #E8A0B4; color: #fff; font-weight: 700; border-radius: 26px; }
+/* セクション共通 */
+.section { padding: 56px 24px; text-align: center; }
+.section h2 { font-family: "Shippori Mincho", serif; font-size: 24px; margin-bottom: 32px; }
+.cards { display: grid; gap: 16px; max-width: 1100px; margin: 0 auto; }
+.card { border-radius: 16px; padding: 24px; }
+
+/* お悩み */
+.worries { background: #fff; }
+.worries .card { background: #FDF6F3; }
+/* メニュー */
+.menu { background: #FDF6F3; }
+.menu .card { background: #fff; }
+.menu h3 { font-family: "Shippori Mincho", serif; font-size: 20px; }
+.price { font-size: 28px; font-weight: 700; color: #E8A0B4; margin: 12px 0; }
+.note { margin-top: 24px; font-size: 13px; }
+/* 選ばれる理由 */
+.reasons { background: #fff; } /* 背景は白 */
+.reasons .card { background: #FDF6F3; } /* カードは薄ピンク */
+.reasons h3 { font-family: "Shippori Mincho", serif; font-size: 18px; margin-bottom: 8px; } /* カード見出し */
+/* お客様の声 */
+.voice { background: #FDF6F3; } /* 背景は薄ピンク */
+.voice .card { background: #fff; } /* カードは白 */
+.who { color: #E8A0B4; font-weight: 700; margin-top: 16px; } /* 誰の声かはピンク太字 */
+/* 施術の流れ */
+.flow { background: #fff; } /* 背景は白 */
+.flow .card { background: #FDF6F3; } /* カードは薄ピンク */
+.flow h3 { font-family: "Shippori Mincho", serif; font-size: 18px; margin-bottom: 8px; } /* ステップ見出し */
+/* 店舗情報 */
+.access { background: #FDF6F3; } /* 背景は薄ピンク */
+.info { background: #fff; max-width: 700px; margin: 0 auto 24px; } /* 情報カードは白・中央 */
+.info p { margin: 16px 0; } /* 行の間隔 */
+.map { background: #F3EAE0; max-width: 700px; height: 280px; margin: 0 auto; border-radius: 16px; display: flex; align-items: center; justify-content: center; } /* 地図の四角・文字は真ん中 */
+/* フッター */
+.footer { background: #4A3F35; color: #fff; text-align: center; padding: 56px 24px; } /* 背景は茶色・文字は白・真ん中 */
+.footer-name { font-family: "Shippori Mincho", serif; font-size: 24px; margin-bottom: 16px; } /* 店名は明朝・大きめ */
+.copy { font-size: 12px; margin-top: 40px; } /* コピーライトは小さく */
+/* PC用 */
+@media (min-width: 768px) {
+  .hero { padding: 0 0 56px; }
+  .hero-photo { width: 100%; height: 720px; border-radius: 0; }
+  .hero h1 { font-size: 40px; }
+  /* PCでは見出しを大きく */
+.section h2 { font-size: 32px; } /* 24px→32px */
+/* お悩み・選ばれる理由・施術の流れは2列 */
+.worries .cards, .reasons .cards, .flow .cards { grid-template-columns: 1fr 1fr; } /* 1frは同じ幅 */
+/* メニューは3列 */
+.menu .cards { grid-template-columns: 1fr 1fr 1fr; }
+/* お客様の声は2列 */
+.voice .cards { grid-template-columns: 1fr 1fr; }
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-photo"><img src="hero.webp" alt="花束を持つ手元"></div>
+  <h1>ネイルサロン フルール</h1>
+  <p>小さな爪に、大きなときめきを。</p>
+  <a class="btn" href="#access">予約する</a>
+</section>
+<section class="section worries">
+  <h2>こんなお悩みありませんか？</h2>
+  <div class="cards">
+    <div class="card">爪が弱くてすぐ割れちゃう</div>
+    <div class="card">自分で塗るとムラになっちゃう</div>
+    <div class="card">どんなデザインが似合うか分からない</div>
+    <div class="card">仕事で派手なネイルができない</div>
+  </div>
+</section>
+<section class="section menu">
+  <h2>メニュー・料金</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>シンプルコース</h3>
+      <p class="price">¥5,800〜</p>
+      <p>ケア＋ワンカラージェル</p>
+    </div>
+    <div class="card">
+      <h3>デザインコース</h3>
+      <p class="price">¥8,800〜</p>
+      <p>ケア＋ジェル＋シンプルアート</p>
+    </div>
+    <div class="card">
+      <h3>プレミアムコース</h3>
+      <p class="price">¥12,800〜</p>
+      <p>デザイン＋フットケア＋アート</p>
+    </div>
+  </div>
+  <p class="note">表示価格はすべて税込です</p>
+</section>
+<!-- 選ばれる理由：sectionは1つのまとまり -->
+<section class="section reasons">
+  <!-- h2は見出し -->
+  <h2>フルールが選ばれる理由</h2>
+  <!-- cardsはカードを並べる箱 -->
+  <div class="cards">
+    <!-- cardが1枚ずつ -->
+    <div class="card">
+      <h3>爪にやさしい施術</h3>
+      <p>削りすぎない、オフも丁寧</p>
+    </div>
+    <div class="card">
+      <h3>似合うデザインを一緒に考える</h3>
+      <p>カウンセリングで相談できる</p>
+    </div>
+    <div class="card">
+      <h3>持ちがいいジェル</h3>
+      <p>丁寧な仕上げで長持ち</p>
+    </div>
+    <div class="card">
+      <h3>お仕事でもOK</h3>
+      <p>ナチュラルデザインも得意</p>
+    </div>
+  </div>
+</section>
+<!-- お客様の声 -->
+<section class="section voice">
+  <h2>お客様の声</h2>
+  <div class="cards">
+    <!-- 声カード1枚目 -->
+    <div class="card">
+      <p>「爪が弱いのが悩みだったのに、フルールに通い始めてから割れにくくなりました」</p>
+      <!-- whoは誰の声か -->
+      <p class="who">20代・会社員</p>
+    </div>
+    <!-- 声カード2枚目 -->
+    <div class="card">
+      <p>「デザインに自信がなかったけど、相談しながら決められて、毎日爪を見るのが楽しいです」</p>
+      <p class="who">30代・主婦</p>
+    </div>
+  </div>
+</section>
+<!-- 施術の流れ -->
+<section class="section flow">
+  <h2>施術の流れ</h2>
+  <div class="cards">
+    <!-- ステップ1 -->
+    <div class="card">
+      <h3>1. ご予約・ご来店</h3>
+      <p>電話・InstagramのDMで受付中</p>
+    </div>
+    <!-- ステップ2 -->
+    <div class="card">
+      <h3>2. カウンセリング</h3>
+      <p>似合うデザインを一緒に決める</p>
+    </div>
+    <!-- ステップ3 -->
+    <div class="card">
+      <h3>3. 施術</h3>
+      <p>爪にやさしく、丁寧に仕上げる</p>
+    </div>
+    <!-- ステップ4 -->
+    <div class="card">
+      <h3>4. お仕上げ</h3>
+      <p>ホームケアのアドバイス付き</p>
+    </div>
+  </div>
+</section>
+<!-- 店舗情報・アクセス：id="access"は予約ボタンの飛び先 -->
+<section class="section access" id="access">
+  <h2>店舗情報・アクセス</h2>
+  <!-- 情報カード -->
+  <div class="card info">
+    <p><strong>住所</strong>　山梨県甲府市・フルール通り</p>
+    <p><strong>営業時間</strong>　10:00〜19:00</p>
+    <p><strong>定休日</strong>　火曜日</p>
+    <p><strong>ご予約</strong>　電話・InstagramのDMで受付中</p>
+  </div>
+  <!-- 地図の四角 -->
+  <div class="map">MAP</div>
+</section>
+<!-- フッター：ページの一番下 -->
+<footer class="footer">
+  <!-- 店名 -->
+  <p class="footer-name">ネイルサロン フルール</p>
+  <!-- キャッチコピー -->
+  <p>小さな爪に、大きなときめきを。</p>
+  <!-- 予約ボタン：#accessへ飛ぶ -->
+  <a class="btn" href="#access">予約する</a>
+  <!-- コピーライト -->
+  <p class="copy">© 2026 Nail Salon Fleur</p>
+</footer>
+</body>
+</html>
