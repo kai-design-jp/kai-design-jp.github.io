@@ -33,6 +33,13 @@
 .work-overlay-name { font-family: "Shippori Mincho", serif; font-size: 28px; margin-bottom: 8px; }
 .work-overlay-catch { font-size: 14px; margin-bottom: 16px; }
 .work-overlay-btn { background: #C98A9B; color: #FFFFFF; padding: 8px 20px; border-radius: 999px; font-size: 13px; }
+		/* あんずだけ実際のボタン色に合わせる */
+.work-overlay-btn-anzu { background: #E9A06B; }
+/* あんずだけ実際のヒーローの置き方に合わせる */
+.work-overlay-anzu { align-items: flex-start; text-align: left; background: rgba(255, 250, 240, 0.35); color: #4A3A2E; }
+.work-overlay-anzu .work-overlay-name { font-size: 16px; margin-bottom: 12px; }
+.work-overlay-anzu .work-overlay-catch { font-family: "Shippori Mincho", serif; font-size: 24px; font-weight: 700; line-height: 1.5; margin-bottom: 12px; }
+.work-overlay-sub { font-size: 12px; margin-bottom: 16px; }
 /* カードのタイトル */
 .work-card h3 { font-family: "Shippori Mincho", serif; font-size: 20px; margin-bottom: 8px; }
 /* カードの説明文 */
@@ -109,7 +116,7 @@ a.work-card { display: block; text-decoration: none; color: inherit; }
 </a>
 	  <a class="work-card" href="https://kai-design-jp.github.io/pet-anzu/" target="_blank"><span class="work-photo">
   <img src="pet-anzu/anzu-hero.png" alt="ペットサロン あんず">
-  <span class="work-overlay">
+  <span class="work-overlay work-overlay-anzu">
     <span class="work-overlay-name">ペットサロン あんず</span>
     <span class="work-overlay-catch">ふわふわのしあわせを、あなたの家族に。</span>
     <span class="work-overlay-btn work-overlay-btn-anzu">予約する</span>
@@ -118,7 +125,8 @@ a.work-card { display: block; text-decoration: none; color: inherit; }
   <a class="work-card" href="https://kai-design-jp.github.io/nail-fleur/" target="_blank">
   <span class="work-photo">
   <img src="nail-fleur/hero.webp" alt="ネイルサロン フルール">
-  <span class="work-overlay">
+  <span class="work-overlay-catch">ふわふわのしあわせを、<br>あなたの家族に。</span>
+<span class="work-overlay-sub">山梨県甲府市・犬と猫のトリミングサロン</span>
     <span class="work-overlay-name">ネイルサロン フルール</span>
     <span class="work-overlay-catch">小さな爪に、大きなときめきを。</span>
     <span class="work-overlay-btn">予約する</span>
