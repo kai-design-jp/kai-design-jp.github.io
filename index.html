@@ -25,6 +25,14 @@
 .work-card { width: 528px; text-align: left; }
 /* カードの写真 ← 高さをそろえて、はみ出た分を切るよ */
 .work-card img { width: 100%; height: 320px; object-fit: cover; display: block; margin-bottom: 24px; }
+		/* 写真の上に文字を重ねるための箱 */
+.work-photo { position: relative; display: block; margin-bottom: 24px; }
+.work-photo img { margin-bottom: 0; }
+/* 写真の上に重なる文字の場所 */
+.work-overlay { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: #FFFFFF; background: rgba(62, 58, 52, 0.28); padding: 24px; }
+.work-overlay-name { font-family: "Shippori Mincho", serif; font-size: 28px; margin-bottom: 8px; }
+.work-overlay-catch { font-size: 14px; margin-bottom: 16px; }
+.work-overlay-btn { background: #C98A9B; color: #FFFFFF; padding: 8px 20px; border-radius: 999px; font-size: 13px; }
 /* カードのタイトル */
 .work-card h3 { font-family: "Shippori Mincho", serif; font-size: 20px; margin-bottom: 8px; }
 /* カードの説明文 */
@@ -99,9 +107,23 @@ a.work-card { display: block; text-decoration: none; color: inherit; }
   <p>人生でいちばん輝く日を、光の中で。河口湖のほとりの小さな結婚式場</p>
   <p class="work-link">サイトを見る →</p>
 </a>
-	  <a class="work-card" href="https://kai-design-jp.github.io/pet-anzu/" target="_blank"><img src="pet-anzu/anzu-hero.png" alt="ペットサロン あんず"><h3>ペットサロン あんず</h3><p>ふわふわのしあわせを、あなたの家族に。甲府のやさしいペットサロン</p><p class="work-link">サイトを見る →</p></a>
+	  <a class="work-card" href="https://kai-design-jp.github.io/pet-anzu/" target="_blank"><span class="work-photo">
+  <img src="pet-anzu/anzu-hero.png" alt="ペットサロン あんず">
+  <span class="work-overlay">
+    <span class="work-overlay-name">ペットサロン あんず</span>
+    <span class="work-overlay-catch">ふわふわのしあわせを、あなたの家族に。</span>
+    <span class="work-overlay-btn">予約する</span>
+  </span>
+</span><h3>ペットサロン あんず</h3><p>ふわふわのしあわせを、あなたの家族に。甲府のやさしいペットサロン</p><p class="work-link">サイトを見る →</p></a>
   <a class="work-card" href="https://kai-design-jp.github.io/nail-fleur/" target="_blank">
+  <span class="work-photo">
   <img src="nail-fleur/hero.webp" alt="ネイルサロン フルール">
+  <span class="work-overlay">
+    <span class="work-overlay-name">ネイルサロン フルール</span>
+    <span class="work-overlay-catch">小さな爪に、大きなときめきを。</span>
+    <span class="work-overlay-btn">予約する</span>
+  </span>
+</span>
   <h3>ネイルサロン フルール</h3>
   <p>小さな爪に、大きなときめきを。爪にやさしいネイルサロンのLP。</p>
   <p class="work-link">サイトを見る →</p>
