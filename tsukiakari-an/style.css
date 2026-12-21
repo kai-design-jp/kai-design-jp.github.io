@@ -1,0 +1,296 @@
+body {
+  margin: 0;
+  font-family: "Shippori Mincho", serif;
+  color: #FFF8EC;
+  background: #0F1B33;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 720px;
+  background: url("images/hero.png") center / cover no-repeat;
+}
+
+.hero__name {
+  position: absolute;
+  left: 96px;
+  top: 230px;
+  margin: 0;
+  font-size: 32px;
+  font-weight: 400;
+}
+
+.hero__catch {
+  position: absolute;
+  left: 96px;
+  top: 296px;
+  margin: 0;
+  font-size: 48px;
+  font-weight: 400;
+}
+
+.btn {
+  display: inline-block;
+  width: 220px;
+  height: 56px;
+  line-height: 56px;
+  text-align: center;
+  font-size: 16px;
+  color: #FFF8EC;
+  background: #B5543C;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #C9674B;
+}
+
+.hero .btn {
+  position: absolute;
+  left: 96px;
+  top: 400px;
+}
+.onsen {
+  position: relative;
+  height: 720px;
+  background: #0F1B33;
+}
+
+.onsen__photo {
+  position: absolute;
+  left: 96px;
+  top: 120px;
+  width: 680px;
+  height: 480px;
+  object-fit: cover;
+}
+
+.onsen__title {
+  position: absolute;
+  left: 872px;
+  top: 220px;
+  margin: 0;
+  font-size: 48px;   /* 40px → 48px */
+  font-weight: 500;  /* Medium はそのままでOK */
+}
+
+.onsen__text {
+  position: absolute;
+  left: 872px;
+  top: 300px;
+  width: 440px;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;  
+  line-height: 1.8;
+  color: rgba(255, 248, 236, 0.9);  
+}
+
+.onsen .btn {
+  position: absolute;
+  left: 872px;
+  top: 420px;
+}
+
+.oheya {
+  position: relative;
+  height: 720px;
+  background: #16233F;
+}
+
+.oheya__title {
+  position: absolute;
+  left: 96px;
+  top: 220px;
+  margin: 0;
+  font-size: 32px;     /* 48px → 32px */
+  font-weight: 500;    /* Medium のまま */
+  line-height: 1.4;    /* 140% を足す */
+}
+
+.oheya__text {
+  position: absolute;
+  left: 96px;
+  top: 300px;
+  width: 440px;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.8;
+  color: rgba(255, 248, 236, 0.9);
+}
+
+.oheya .btn {
+  position: absolute;
+  left: 96px;
+  top: 420px;
+}
+
+.oheya__photo {
+  position: absolute;
+  left: 664px;
+  top: 120px;
+  width: 680px;
+  height: 480px;
+  object-fit: cover;
+}
+
+.oryori {
+  position: relative;
+  height: 720px;
+  background: #0F1B33;
+}
+
+.oryori__photo {
+  position: absolute;
+  left: 96px;
+  top: 120px;
+  width: 680px;
+  height: 480px;
+  object-fit: cover;
+}
+
+.oryori__title {
+  position: absolute;
+  left: 872px;
+  top: 211px;
+  margin: 0;
+  font-size: 32px;
+  font-weight: 500;
+}
+
+.oryori__course {
+  position: absolute;
+  left: 872px;
+  top: 281px;
+  margin: 0;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.oryori__text {
+  position: absolute;
+  left: 872px;
+  top: 342px;
+  width: 480px;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.8;
+  color: rgba(255, 248, 236, 0.9);
+}
+
+.oryori .btn {
+  position: absolute;
+  left: 872px;
+  top: 462px;
+}
+
+.plans {
+  position: relative;
+  height: 720px;
+  background: #1B2B4D;
+}
+
+.plans__title {
+  position: absolute;
+  left: 96px;
+  top: 80px;
+  margin: 0;
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 0.6;
+}
+
+.plans__lead {
+  position: absolute;
+  left: 96px;
+  top: 136px;
+  margin: 0;
+  font-size: 16px;
+}
+
+.plans__list {
+  position: absolute;
+  left: 96px;
+  top: 200px;
+  display: flex;
+  gap: 48px;
+}
+
+.card {
+  position: relative;
+  width: 384px;
+  height: 460px;
+  background: #263861;
+  border-radius: 16px;
+}
+
+.card--recommend {
+  box-shadow: inset 0 0 0 2px #C9A86A;
+}
+
+.card__badge,
+.card__name,
+.card__room,
+.card__dish,
+.card__price,
+.card__note {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  margin: 0;
+  text-align: center;
+}
+
+.card__badge { top: 19px;  font-size: 14px; color: #C9A86A; }
+.card__name  { top: 64px;  font-size: 32px; font-weight: 500; line-height: 1.4; }
+.card__room  { top: 175px; font-size: 16px; line-height: 1.4; }
+.card__dish  { top: 219px; font-size: 16px; line-height: 1.4; }
+.card__price { top: 308px; font-size: 32px; font-weight: 500; line-height: 1.4; }
+.card__note  { top: 370px; font-size: 14px; line-height: 1.5; }
+
+.inner {
+  position: relative;
+  width: 1440px;
+  height: 100px;
+  margin: 0 auto;
+}
+
+.footer {
+  position: relative;
+  height: 480px;
+  background: #0A1426;
+}
+
+.footer__name,
+.footer__label,
+.footer__text,
+.footer__copy {
+  position: absolute;
+  margin: 0;
+}
+
+.footer__name { left: 96px; top: 80px; font-size: 28px; font-weight: 500; line-height: 1.4; }
+
+.footer__label { font-size: 16px; font-weight: 500; line-height: 1.4; }
+.footer__text  { font-size: 14px; line-height: 1.8; color: rgba(255, 248, 236, 0.9); }
+
+.footer__label--address { left: 96px;  top: 209px; }
+.footer__text--address  { left: 96px;  top: 243px; }
+
+.footer__label--reserve { left: 560px; top: 80px; }
+.footer__text--reserve  { left: 560px; top: 116px; }
+
+.footer__label--hours { left: 560px; top: 209px; }
+.footer__text--hours  { left: 560px; top: 243px; }
+
+.footer .btn {
+  position: absolute;
+  left: 992px;
+  top: 80px;
+}
+
+.footer__copy { left: 96px; top: 400px; font-size: 14px; }
