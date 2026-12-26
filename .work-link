@@ -1,10 +1,16 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
+<head><style>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Kai PORTFOLIO</title>
 	<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Shippori+Mincho:wght@500;600&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+	.work-card > img, .work-photo { border-radius: 12px; box-shadow: 0 8px 24px rgba(62, 58, 52, 0.10); }
+.work-photo { overflow: hidden; }
+a.work-card { transition: transform 0.3s; }
+a.work-card:hover { transform: translateY(-6px); }
+a.work-card:hover .work-link { text-decoration: underline; text-underline-offset: 4px; }
+.work-card h3 { letter-spacing: 0.05em; }
 	<style>
 		* { margin: 0; padding: 0; box-sizing: border-box; }
 		body { background: #FDF3F5; color: #3E3A34; font-family: "Zen Kaku Gothic New", sans-serif; }
