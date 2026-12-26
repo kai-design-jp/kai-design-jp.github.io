@@ -327,6 +327,57 @@ body {
   .hero__catch {
     font-size: 32px;
   }
+
+    /* 月見の湯・灯りの間・旬彩の膳 */
+  .onsen,
+  .oheya,
+  .oryori {
+    height: auto;
+    padding: 48px 0;
+  }
+  .onsen .inner,
+  .oheya .inner,
+  .oryori .inner {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    height: auto;
+  }
+  .onsen__photo,
+  .onsen__title,
+  .onsen__text,
+  .onsen .btn,
+  .oheya__photo,
+  .oheya__title,
+  .oheya__text,
+  .oheya .btn,
+  .oryori__photo,
+  .oryori__title,
+  .oryori__course,
+  .oryori__text,
+  .oryori .btn {
+    position: static;
+  }
+  .onsen__photo,
+  .oheya__photo,
+  .oryori__photo {
+    width: 100%;
+    height: 240px;
+  }
+  .onsen__text,
+  .oheya__text,
+  .oryori__text {
+    width: auto;
+  }
+  .onsen__title,
+  .oheya__title,
+  .oryori__title {
+    font-size: 32px;
+  }
+  .oheya__photo {
+    order: -1;
+  }
 }
 
 .hero__catch span {
