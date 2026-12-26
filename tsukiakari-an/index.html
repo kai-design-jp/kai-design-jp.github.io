@@ -8,6 +8,39 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  /* ===== スマホ用（768px以下） ===== */
+@media (max-width: 768px) {
+
+  /* 共通：1440px固定をやめて、画面幅に合わせる */
+  .inner {
+    width: 100%;
+    padding: 0 24px;
+    box-sizing: border-box;
+  }
+
+  /* ヒーロー */
+  .hero {
+    height: 560px;
+  }
+  .hero .inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .hero__name,
+  .hero__catch,
+  .hero .btn {
+    position: static;
+  }
+  .hero__name {
+    font-size: 24px;
+  }
+  .hero__catch {
+    font-size: 32px;
+  }
+}
 </head>
 <body>
   <header class="hero">
