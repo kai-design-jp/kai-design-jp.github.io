@@ -328,3 +328,7 @@ body {
     font-size: 32px;
   }
 }
+
+.hero__catch span {
+  display: inline-block;
+}
