@@ -405,6 +405,34 @@ body {
     width: 100%;
     max-width: 384px;
   }
+
+    /* フッター */
+  .footer {
+    height: auto;
+    padding: 48px 0;
+  }
+  .footer .inner {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    height: auto;
+  }
+  .footer .inner > * {
+    position: static;
+  }
+  .footer p {
+    width: auto;
+  }
+  .footer h2 {
+    margin-top: 24px;
+  }
+  .footer .btn {
+    margin-top: 24px;
+  }
+  .footer__copy {
+    margin-top: 24px;
+  }
 }
 
 .hero__catch span {
