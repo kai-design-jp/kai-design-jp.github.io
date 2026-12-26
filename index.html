@@ -34,7 +34,7 @@ a.work-card:hover .work-link { text-decoration: underline; text-underline-offset
 /* カード1つ分 */
 .work-card { width: 528px; text-align: left; }
 /* カードの写真 ← 高さをそろえて、はみ出た分を切るよ */
-.work-card img { width: 100%; height: 320px; object-fit: cover; display: block; margin-bottom: 24px; }
+.work-card img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; display: block; margin-bottom: 24px; }
 		/* 写真の上に文字を重ねるための箱 */
 .work-photo { position: relative; display: block; margin-bottom: 24px; }
 .work-photo img { margin-bottom: 0; }
@@ -150,7 +150,7 @@ a.work-card { display: block; text-decoration: none; color: inherit; }
 </a>
   <a class="work-card" href="https://kai-design-jp.github.io/tsukiakari-an/" target="_blank">
     <span class="work-photo">
-      <img src="tsukiakari-hero.png" alt="旅館 月灯り庵" style="object-position: left center;">
+      <img src="tsukiakari-hero.png" alt="旅館 月灯り庵" >
     </span>
     <h3>月灯り庵</h3>
     <p>月明かりと湯けむりに包まれる、心ほどける静かな夜の宿</p>
