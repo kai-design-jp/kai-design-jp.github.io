@@ -62,6 +62,10 @@ a.work-card:hover .work-link { text-decoration: underline; text-underline-offset
 .about-title { font-family: "Shippori Mincho", serif; font-size: 32px; margin-bottom: 32px; }
 /* 紹介文 ← 行間を広めにして読みやすくするよ */
 .about-text { font-size: 15px; line-height: 2; max-width: 640px; margin: 0 auto; text-align: left; } /* 文章は左揃えにするよ */
+		/* ABOUTの細い線 ← ヒーローと同じピンクだよ */
+.about-line { display: block; width: 40px; height: 1px; background: #C98A9B; margin: 0 auto 32px; }
+/* ひとこと ← 大きめの明朝体で、目に留まるようにするよ */
+.about-lead { font-family: "Shippori Mincho", serif; font-size: 22px; line-height: 1.8; letter-spacing: 0.08em; margin-bottom: 32px; }
 /* フッター：一番下のセクション ← 背景は濃いチャコールにするよ */
 .footer { background: #3E3A34; padding: 48px 0; text-align: center; color: #F7F4EF; }
 /* フッターの名前 */
@@ -75,6 +79,7 @@ a.work-card:hover .work-link { text-decoration: underline; text-underline-offset
   .hero-name { font-size: 36px; } /* 名前を少し小さくするよ */
   .hero-catch { font-size: 18px; } /* キャッチコピーも少し小さくするよ */
   .works-title, .about-title { font-size: 24px; } /* 見出しを少し小さくするよ */
+  .about-lead { font-size: 18px; } /* スマホでは少し小さくするよ */
   .works, .about { padding: 64px 24px; } /* 左右に余白を作るよ */
   .works-list { flex-direction: column; align-items: center; gap: 48px; } /* カードを縦に並べるよ */
   .work-card { width: 100%; max-width: 528px; } /* カードを画面幅いっぱいに広げるよ */
@@ -153,7 +158,9 @@ a.work-card { display: block; text-decoration: none; color: inherit; }
 <section class="about">
   <p class="about-label">ABOUT</p>
   <h2 class="about-title">プロフィール</h2>
- <p class="about-text">Kaiはフリーランスのウェブデザイナーを目指して、2026年11月から勉強中。Figmaでデザインし、HTMLとCSSで形にするところまで、7つのサイトを作りました。制作を通して意識しているのは、業種ごとの雰囲気を表現することと、訪れた人が迷わず使えるようにすることです。<br><br>制作のご依頼は、準備ができ次第、お受けする予定です。お店の空気まで伝わる、世界観のあるサイトを作れるように、これからも作品を増やしていきます。</p>
+  <span class="about-line"></span>
+  <p class="about-lead">お店の空気まで伝わる、<br>世界観のあるサイトを。</p>
+  <p class="about-text">Kaiはフリーランスのウェブデザイナーを目指して、2026年11月から勉強中。Figmaでデザインし、HTMLとCSSで形にするところまで、7つのサイトを作りました。制作を通して意識しているのは、業種ごとの雰囲気を表現することと、訪れた人が迷わず使えるようにすることです。<br><br>制作のご依頼は、準備ができ次第、お受けする予定です。これからも作品を増やしていきます。</p>
 </section>
 <!-- フッター -->
 <footer class="footer">
